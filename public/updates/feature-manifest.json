@@ -1,0 +1,133 @@
+{
+  "manifestVersion": 2,
+  "latestVersion": "6.3.0",
+  "releasedAt": "2026-12-27",
+  "channel": "stable",
+  "newEngines": [
+    {
+      "id": "veo-motion-3",
+      "name": "Veo 3.1 Motion",
+      "badge": "BARU",
+      "description": "Render transisi video 1080p halus untuk TikTok Shop & Reels"
+    }
+  ],
+  "upcomingFeatures": [
+    {
+      "id": "packaging-3d-ai",
+      "name": "AI Packaging & Kemasan 3D",
+      "categoryId": "produk-marketing",
+      "description": "Ubah desain label datar menjadi kemasan box, pouch, dan botol 3D siap cetak.",
+      "isNew": true,
+      "featured": true,
+      "sampleImage": "/samples/product.jpg",
+      "tips": [
+        "Gunakan gambar produk atau label dengan pencahayaan jelas",
+        "Pilih bentuk kemasan atau deskripsikan bahan (doff, glossy, kraft)"
+      ],
+      "bgPresets": ["Auto", "Studio Putih", "Meja Marmer", "Rak Toko Premium"],
+      "styleModes": ["Realistis", "3D Render", "Katalog Studio"],
+      "processorMode": "product-studio",
+      "releasedIn": "6.3.0"
+    },
+    {
+      "id": "katalog-marketplace",
+      "name": "Foto Katalog Marketplace Pro",
+      "categoryId": "super-produk",
+      "description": "Generate otomatis foto utama Shopee/Tokopedia lengkap dengan badge promo & frame rapi.",
+      "isNew": true,
+      "featured": true,
+      "sampleImage": "/samples/product.jpg",
+      "tips": [
+        "Upload foto produk dari HP tanpa perlu hapus background manual",
+        "Tambahkan judul promo singkat agar langsung siap upload ke marketplace"
+      ],
+      "hasTitleInputs": true,
+      "bgPresets": ["Studio Putih", "Gradien Hangat", "Studio Premium", "Podium Minimalis"],
+      "styleModes": ["Realistis", "E-Commerce Clean"],
+      "processorMode": "banner",
+      "releasedIn": "6.3.0"
+    },
+    {
+      "id": "restorasi-4k-ultra",
+      "name": "Restorasi Foto Rusak 4K",
+      "categoryId": "edit-manipulasi",
+      "description": "Pulihkan foto lama yang buram, robek, atau pudar menjadi tajam beresolusi tinggi.",
+      "isNew": true,
+      "featured": true,
+      "sampleImage": "/samples/portrait.jpg",
+      "tips": [
+        "Scan atau foto ulang cetakan foto lama tanpa pantulan flash",
+        "Pilih mode warna alami untuk mewarnai foto hitam putih"
+      ],
+      "bgPresets": ["Auto", "Warna Alami", "Hitam Putih Tajam"],
+      "styleModes": ["Realistis HD", "Dokumenter Klasik"],
+      "processorMode": "enhance",
+      "releasedIn": "6.3.0"
+    },
+    {
+      "id": "ai-tryon-couple",
+      "name": "Try-On Busana Couple Lebaran",
+      "categoryId": "super-produk",
+      "description": "Padukan busana sarimbit atau couple modern dengan pencahayaan studio hangat.",
+      "isNew": true,
+      "featured": true,
+      "sampleImage": "/samples/fashion.jpg",
+      "tips": [
+        "Upload foto wajah/badan setengah badan dengan ekspresi santai",
+        "Tuliskan warna atau motif kain (tenun, batik, linen sage)"
+      ],
+      "bgPresets": ["Studio Putih", "Studio Premium", "Ruang Tamu Estetik", "Outdoor Golden Hour"],
+      "styleModes": ["Realistis", "Editorial Majalah"],
+      "processorMode": "portrait-studio",
+      "releasedIn": "6.3.0"
+    }
+  ],
+  "changelog": [
+    {
+      "version": "6.3.0",
+      "date": "27 Des 2026",
+      "title": "Rilis Akhir Tahun: Kemasan 3D, Katalog Marketplace & Veo Motion",
+      "highlights": [
+        "Tambah 4 fitur baru: AI Packaging 3D, Foto Katalog Marketplace Pro, Restorasi 4K, dan Try-On Couple",
+        "Dukungan engine Veo 3.1 Motion untuk ekspor klip iklan vertikal 9:16",
+        "Sinkronisasi manifest fitur otomatis tanpa reload halaman"
+      ]
+    },
+    {
+      "version": "6.2.0",
+      "date": "10 Des 2026",
+      "title": "Video AI, Kuas Ajaib Interaktif & Perbandingan Before/After",
+      "highlights": [
+        "Hadir kategori baru VIDEO AI & MOTION untuk konten TikTok & Reels",
+        "Fitur Kuas Ajaib kini mendukung kanvas coretan masker langsung di browser",
+        "Slider Before/After di modal pratinjau hasil generasi"
+      ]
+    },
+    {
+      "version": "6.0.0",
+      "date": "18 Agu 2026",
+      "title": "Ekspansi 60+ Fitur & Multi-Engine AI",
+      "highlights": [
+        "Integrasi pilihan model Nano Banana Pro, GPT Image 2, Seedream 4.0, dan Grok Image",
+        "Penambahan Food Photography, Cipta Mascot, 3D Isometric, Face Swap, dan Barbershop AI"
+      ]
+    },
+    {
+      "version": "5.41.0",
+      "date": "02 Apr 2026",
+      "title": "Peningkatan Studio Busana & Hijab + Banner Iklan",
+      "highlights": [
+        "Perbaikan akurasi lipatan kain pada Studio Hijab & Studio Busana",
+        "Template Banner Iklan dengan input Judul Besar & Logo PNG opsional"
+      ]
+    },
+    {
+      "version": "5.36.0",
+      "date": "27 Mar 2026",
+      "title": "Rilis Awal 36 Fitur Studio AI",
+      "highlights": [
+        "Pas Foto Warna, Foto Maternity, Prewedding, Sketsa to Gambar, Miniatur Diorama, dan 31 tool lainnya"
+      ]
+    }
+  ]
+}
